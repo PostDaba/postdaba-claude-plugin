@@ -1,0 +1,22 @@
+{
+  "name": "postdaba",
+  "displayName": "PostDaba",
+  "version": "1.0.0",
+  "description": "Plan, write and schedule posts for your own social media channels in PostDaba: plan a week, turn an article into posts, check your calendar and see what worked.",
+  "author": {
+    "name": "BEQODIA LTD",
+    "email": "support@postdaba.com",
+    "url": "https://postdaba.com"
+  },
+  "homepage": "https://postdaba.com/mcp/claude",
+  "repository": "https://github.com/beqodia-labs/postdaba-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "marketing",
+    "content calendar",
+    "analytics"
+  ],
+  "privacyPolicyUrl": "https://postdaba.com/privacy"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postdaba": {
+      "type": "http",
+      "url": "https://app.postdaba.com/mcp-oauth-claude"
+    }
+  }
+}
