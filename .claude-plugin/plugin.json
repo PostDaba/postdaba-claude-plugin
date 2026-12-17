@@ -10,6 +10,8 @@
   },
   "homepage": "https://postdaba.com/mcp/claude",
   "repository": "https://github.com/beqodia-labs/postdaba-claude-plugin",
+  "documentationUrl": "https://postdaba.com/developers/ai-assistants",
+  "supportUrl": "https://postdaba.com/contact",
   "license": "MIT",
   "keywords": [
     "social media",
@@ -18,5 +20,6 @@
     "content calendar",
     "analytics"
   ],
-  "privacyPolicyUrl": "https://postdaba.com/privacy"
+  "privacyPolicyUrl": "https://postdaba.com/privacy",
+  "termsOfServiceUrl": "https://postdaba.com/terms"
 }
